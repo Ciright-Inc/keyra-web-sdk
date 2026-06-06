@@ -1,0 +1,32 @@
+{
+  "name": "keyra-web-partner-proxy-example",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n api,spa -c blue,green \"npm run dev:api\" \"npm run dev:spa\"",
+    "dev:api": "node --watch server/index.js",
+    "dev:spa": "vite",
+    "build:spa": "vite build",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@keyra/typescript-sdk": "file:../../../keyra-server-sdk",
+    "@keyra/web-sdk": "file:../..",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.9.2",
+    "vite": "^6.2.0"
+  }
+}
