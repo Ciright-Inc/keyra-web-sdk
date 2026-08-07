@@ -2,7 +2,7 @@
 
 Browser SDK for KEYRA **OAuth verify** (popup/redirect) and **Partner 2FA** (via your API proxy).
 
-**Full documentation:** [docs/README.md](./docs/README.md)
+**Full documentation:** [docs/README.md](https://github.com/Ciright-Inc/keyra-web-sdk/blob/main/docs/README.md)
 
 ---
 
@@ -22,8 +22,8 @@ I want KEYRA to host the verification UI after login
 
 | Integration | Browser entry | Secret key | Docs |
 |-------------|---------------|------------|------|
-| **OAuth verify** | `createKeyraAuth` | Server only (`/verify/validate`) | [OAuth](./docs/oauth/index.md) |
-| **Partner 2FA** | `createKeyraPartner2FA` | Server only (proxy routes) | [Partner 2FA](./docs/partner-2fa/index.md) |
+| **OAuth verify** | `createKeyraAuth` | Server only (`/verify/validate`) | [OAuth](https://github.com/Ciright-Inc/keyra-web-sdk/blob/main/docs/oauth/index.md) |
+| **Partner 2FA** | `createKeyraPartner2FA` | Server only (proxy routes) | [Partner 2FA](https://github.com/Ciright-Inc/keyra-web-sdk/blob/main/docs/partner-2fa/index.md) |
 
 Always **validate verification on your server** — this SDK does not establish server-side trust by itself.
 
@@ -167,7 +167,7 @@ This browser SDK still exposes the same Partner 2FA method names (typed), but th
 
 `get2FAStatus`, `enable2FA`, `pollEnrollment`, `waitForEnrollment`, `startAuthentication`, `pollChallenge`, `waitForChallengeApproval`, `consumeChallenge`, `disable2FA`, `recoverIdentity`, `generateRecoveryCodes`
 
-See: [Partner 2FA docs](./docs/partner-2fa/index.md) and [web-partner-proxy](./docs/integrations/web-partner-proxy.md).
+See: [Partner 2FA docs](https://github.com/Ciright-Inc/keyra-web-sdk/blob/main/docs/partner-2fa/index.md) and [web-partner-proxy](https://github.com/Ciright-Inc/keyra-web-sdk/blob/main/docs/integrations/web-partner-proxy.md).
 
 ### Enrollment flow (how your app fits together)
 
@@ -197,21 +197,21 @@ sequenceDiagram
 | **Your SPA** | Display QR; poll **your** routes only (no `clientSecret`) |
 | **get-started** | Public enroll: phone, OTP, `simsecure_session` cookie |
 
-Full enroll steps and status codes: [@keyra/typescript-sdk — Enrollment flow](../keyra-server-sdk/README.md#enrollment-flow-first-time-setup).
+Full enroll steps and status codes: [@keyra/typescript-sdk — Enrollment flow](https://github.com/Ciright-Inc/keyra-typescript-sdk/blob/main/README.md#enrollment-flow-first-time-setup).
 
 Examples:
 
-- [web-partner-proxy](./examples/web-partner-proxy/) — Express `/api/keyra` proxy + React SPA using `createKeyraPartner2FA`
-- [partner-email-login](../keyra-server-sdk/examples/partner-email-login/) — same flow with `@keyra/typescript-sdk` custom routes only
+- [web-partner-proxy](https://github.com/Ciright-Inc/keyra-web-sdk/tree/main/examples/web-partner-proxy) — Express `/api/keyra` proxy + React SPA using `createKeyraPartner2FA`
+- [partner-email-login](https://github.com/Ciright-Inc/keyra-typescript-sdk/tree/main/examples/partner-email-login) — same flow with `@keyra/typescript-sdk` custom routes only
 
 ---
 
 ## Links
 
-- [Documentation hub](./docs/README.md) — getting started, API reference, proxy guide  
-- [Server SDK](../keyra-server-sdk/docs/README.md) — authorize/verify + Partner 2FA (Node)  
-- [Java SDK](../keyra-java-sdk/docs/README.md) — JVM equivalent  
-- [SDK parity vs server-sdk](./docs/sdk-parity.md)  
-- [Demo README](examples/local-test-app/README.md)
+- [Documentation hub](https://github.com/Ciright-Inc/keyra-web-sdk/blob/main/docs/README.md) — getting started, API reference, proxy guide  
+- [Server SDK](https://github.com/Ciright-Inc/keyra-typescript-sdk/blob/main/docs/README.md) — authorize/verify + Partner 2FA (Node)  
+- [Java SDK](https://github.com/Ciright-Inc/keyra-java-sdk/blob/main/docs/README.md) — JVM equivalent  
+- [SDK parity vs server-sdk](https://github.com/Ciright-Inc/keyra-web-sdk/blob/main/docs/sdk-parity.md)  
+- [Demo README](https://github.com/Ciright-Inc/keyra-web-sdk/blob/main/examples/local-test-app/README.md)
 
 MIT

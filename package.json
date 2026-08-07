@@ -1,6 +1,6 @@
 {
   "name": "@keyra/web-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Frontend-first browser SDK for KEYRA verification (post-login step-up approval).",
   "license": "MIT",
   "type": "module",
